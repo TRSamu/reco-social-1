@@ -1,0 +1,3 @@
+# Link della CTA principale (modifica l'URL qui sotto e salva)
+# Sono supportati sia URL diretti che link Markdown, ad es. [CTA](https://esempio.com)
+https://go.freerewards.blog/click
